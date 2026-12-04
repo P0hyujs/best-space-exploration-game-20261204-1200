@@ -1,0 +1,162 @@
+/* Farlight Survey — HUD styling. Deep-space navy, warm amber accents. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02040a;
+  color: #eaf1ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #04060f;
+}
+
+#game-canvas {
+  display: block;
+  width: 1280px;
+  height: 720px;
+}
+
+#top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 14px;
+  pointer-events: none;
+  background: linear-gradient(rgba(2, 4, 12, 0.85), rgba(2, 4, 12, 0));
+}
+
+#title-block { display: flex; flex-direction: column; gap: 2px; }
+
+#game-title {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #ffd678;
+}
+
+#objective-text {
+  font-size: 12.5px;
+  color: #b9c8e8;
+}
+
+#resources {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.fuel-wrap { display: flex; flex-direction: column; gap: 3px; }
+
+#fuel-text { font-size: 12px; color: #bfe6ff; }
+
+#fuel-track {
+  width: 130px;
+  height: 8px;
+  background: rgba(120, 150, 200, 0.25);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#fuel-bar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #3fae5a, #8be28b);
+  border-radius: 4px;
+  transition: width 0.2s linear;
+}
+
+#fuel-bar.low { background: linear-gradient(90deg, #c23b12, #ff7a2f); }
+
+.resource { color: #eaf1ff; white-space: nowrap; }
+#clock-text { color: #ffd678; font-size: 15px; }
+#clock-text.low { color: #ff7a5c; }
+#score-text { color: #8be28b; }
+
+#side-panel {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 348px;
+  max-height: 330px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+  background: rgba(5, 10, 26, 0.82);
+  border: 1px solid rgba(140, 170, 255, 0.28);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+#survey-text {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffd678;
+  margin-bottom: 6px;
+}
+
+#side-panel h2 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9fc3ff;
+}
+
+#log-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #d7e2f5;
+  max-height: 150px;
+}
+
+#log-list li { margin-bottom: 5px; }
+#log-list li:last-child { color: #ffffff; }
+
+.log-time {
+  color: #7fa3d8;
+  font-weight: 700;
+  margin-right: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+#hint-text {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: #bfe6ff;
+  min-height: 17px;
+}
+
+#message-text {
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #c9a6ff;
+  min-height: 17px;
+}
+
+#controls-help {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(140, 170, 255, 0.2);
+  font-size: 11px;
+  color: #8fa3c8;
+}
