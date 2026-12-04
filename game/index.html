@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farlight Survey — Chart the Kestrel Reach</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+  <header id="top-bar">
+    <div id="title-block">
+      <span id="game-title">FARLIGHT SURVEY</span>
+      <span id="objective-text">Objective: scan 6 worlds, then dock at Beaconhome</span>
+    </div>
+    <div id="resources">
+      <div class="fuel-wrap">
+        <span id="fuel-text">FUEL 100 / 100</span>
+        <div id="fuel-track"><div id="fuel-bar"></div></div>
+      </div>
+      <span id="ore-text" class="resource">ORE 0</span>
+      <span id="samples-text" class="resource">SAMPLES 0</span>
+      <span id="relics-text" class="resource">RELICS 0</span>
+      <span id="score-text" class="resource">SCORE 0</span>
+      <span id="clock-text" class="resource">T-10:00</span>
+    </div>
+  </header>
+  <aside id="side-panel">
+    <div id="survey-text">SURVEY 0/6 WORLDS • 0/3 HIDDEN SITES</div>
+    <h2>DISCOVERY LOG</h2>
+    <ul id="log-list"></ul>
+    <div id="hint-text"></div>
+    <div id="message-text"></div>
+    <div id="controls-help">W thrust &nbsp;•&nbsp; A/D steer &nbsp;•&nbsp; S brake &nbsp;•&nbsp; SPACE scan &nbsp;•&nbsp; E harvest &nbsp;•&nbsp; click a planet for autopilot</div>
+  </aside>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
